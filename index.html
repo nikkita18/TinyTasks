@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TinyTasks — Small Tasks. Big Impact.</title>
+  <meta name="description" content="AI-powered micro-task marketplace connecting people who need small tasks done with nearby people who want to earn quickly." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon (emoji fallback) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237C5CFC'/%3E%3Cstop offset='100%25' stop-color='%23A78BFA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='36' height='36' rx='8' fill='url(%23g)'/%3E%3Cpath d='M19.5 7L11 20h5.5l-1 9L25 16h-5.5z' fill='white'/%3E%3Cpath d='M10 25l3-3 2 2 5-5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='.55'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+            <path d="M19.5 7L11 20h5.5l-1 9L25 16h-5.5z" fill="white"/>
+            <path d="M10 25l3-3 2 2 5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+          </svg>
+        </div>
+        Tiny<span>Tasks</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#categories">Categories</a>
+        <a href="#for-taskers">For Taskers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#home" class="btn btn-primary nav-cta">Get Started</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero page-section" id="home">
+    <!-- Floating background shapes -->
+    <div class="hero-shapes">
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          AI-Powered Micro-Task Marketplace
+        </div>
+
+        <h1>Small Tasks.<br><span class="text-gradient">Big Impact.</span></h1>
+
+        <p>AI-powered platform connecting everyday tasks with people ready to earn. Get things done faster, smarter, and locally.</p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            🚀 Get Started
+          </a>
+          <a href="#demo" class="btn btn-secondary">
+            📝 Post a Task
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>10K+</strong>
+            <span>Tasks Completed</span>
+          </div>
+          <div class="hero-stat">
+            <strong>5K+</strong>
+            <span>Active Taskers</span>
+          </div>
+          <div class="hero-stat">
+            <strong>4.9★</strong>
+            <span>Avg Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="images/hero-illustration.png" alt="TinyTasks platform illustration — people helping with everyday tasks" />
+
+          <!-- Floating info cards -->
+          <div class="floating-card card-1">
+            <div class="fc-icon" style="background:rgba(52,211,153,.15);">✅</div>
+            <div>
+              <div class="fc-text">Task Completed!</div>
+              <div class="fc-sub">Delivery in 15 min</div>
+            </div>
+          </div>
+
+          <div class="floating-card card-2">
+            <div class="fc-icon" style="background:rgba(124,92,252,.12);">🤖</div>
+            <div>
+              <div class="fc-text">AI Match Found</div>
+              <div class="fc-sub">98% compatibility</div>
+            </div>
+          </div>
+
+          <div class="floating-card card-3">
+            <div class="fc-icon" style="background:rgba(251,191,36,.15);">💰</div>
+            <div>
+              <div class="fc-text">₹350 Earned</div>
+              <div class="fc-sub">Instant payout</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how-it-works section page-section" id="how-it-works">
+    <div class="container text-center">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Three Simple Steps</h2>
+      <p class="section-subtitle">Getting things done has never been easier. Our AI handles the matching so you don't have to.</p>
+
+      <div class="hiw-grid">
+        <!-- Step 1 -->
+        <div class="hiw-card reveal">
+          <div class="hiw-step">
+            📝
+            <span class="step-num">1</span>
+          </div>
+          <h3>Post a Task</h3>
+          <p>Describe what you need done. Our AI will help write the perfect task description and suggest a fair price.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="hiw-card reveal">
+          <div class="hiw-step">
+            🤖
+            <span class="step-num">2</span>
+          </div>
+          <h3>AI Finds the Best Match</h3>
+          <p>Our smart matching algorithm finds the most qualified nearby tasker based on skills, ratings, and proximity.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="hiw-card reveal">
+          <div class="hiw-step">
+            🎉
+            <span class="step-num">3</span>
+          </div>
+          <h3>Done &amp; Paid</h3>
+          <p>Task gets completed, you approve, and payment is released instantly. It's that simple.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORIES ============ -->
+  <section class="section page-section" id="categories">
+    <div class="container text-center">
+      <span class="section-label">Categories</span>
+      <h2 class="section-title">What Can You Get Done?</h2>
+      <p class="section-subtitle">From quick errands to specialized gigs — find help for almost anything.</p>
+
+      <div class="categories-grid">
+        <div class="category-card reveal">
+          <div class="cat-icon">📦</div>
+          <h3>Delivery</h3>
+          <p>Package pickups, grocery runs, and same-day deliveries</p>
+          <span class="cat-count">1,200+ tasks</span>
+        </div>
+
+        <div class="category-card reveal">
+          <div class="cat-icon">🛒</div>
+          <h3>Errands</h3>
+          <p>Shopping, returns, queuing, and everyday errands</p>
+          <span class="cat-count">980+ tasks</span>
+        </div>
+
+        <div class="category-card reveal">
+          <div class="cat-icon">✨</div>
+          <h3>Cleaning</h3>
+          <p>Home cleaning, organizing, laundry, and deep cleans</p>
+          <span class="cat-count">750+ tasks</span>
+        </div>
+
+        <div class="category-card reveal">
+          <div class="cat-icon">🐾</div>
+          <h3>Pet Care</h3>
+          <p>Dog walking, pet sitting, grooming, and vet visits</p>
+          <span class="cat-count">620+ tasks</span>
+        </div>
+
+        <div class="category-card reveal">
+          <div class="cat-icon">🎉</div>
+          <h3>Event Help</h3>
+          <p>Party setup, catering help, photography, and cleanup</p>
+          <span class="cat-count">430+ tasks</span>
+        </div>
+
+        <div class="category-card reveal">
+          <div class="cat-icon">💻</div>
+          <h3>Online Gigs</h3>
+          <p>Data entry, research, design, writing, and virtual tasks</p>
+          <span class="cat-count">890+ tasks</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFITS ============ -->
+  <section class="benefits section page-section" id="benefits">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Benefits</span>
+        <h2 class="section-title">Why Choose TinyTasks?</h2>
+        <p class="section-subtitle">Whether you need help or want to earn, TinyTasks has you covered.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <!-- For Users -->
+        <div class="reveal">
+          <h3 class="benefit-col-title">
+            <span style="font-size:1.5rem;">👤</span> For Task Posters
+          </h3>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:rgba(124,92,252,.1); color:var(--primary);">⚡</div>
+            <div>
+              <h4>Lightning Fast</h4>
+              <p>Get matched with a tasker in under 2 minutes</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:rgba(52,211,153,.1); color:var(--accent-dark);">🛡️</div>
+            <div>
+              <h4>Safe &amp; Secure</h4>
+              <p>All taskers are verified. Payment held until you approve.</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:rgba(96,165,250,.1); color:var(--sky);">💡</div>
+            <div>
+              <h4>AI-Powered Pricing</h4>
+              <p>Get fair price suggestions based on task type and demand</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- For Taskers -->
+        <div class="reveal">
+          <h3 class="benefit-col-title">
+            <span style="font-size:1.5rem;">🎯</span> For Taskers
+          </h3>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:rgba(255,107,138,.1); color:var(--coral);">💰</div>
+            <div>
+              <h4>Earn Flexibly</h4>
+              <p>Choose your own tasks, schedule, and earning goals</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:rgba(251,191,36,.1); color:var(--amber);">📍</div>
+            <div>
+              <h4>Nearby Tasks</h4>
+              <p>Find tasks close to you — no long commutes</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" style="background:rgba(167,139,250,.1); color:var(--primary-light);">🏆</div>
+            <div>
+              <h4>Build Your Reputation</h4>
+              <p>Earn ratings and unlock higher-paying premium tasks</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AI FEATURES ============ -->
+  <section class="ai-features section page-section" id="ai-features">
+    <!-- Animated particles -->
+    <div class="ai-particles" id="aiParticles"></div>
+
+    <div class="container text-center">
+      <span class="section-label">AI-Powered</span>
+      <h2 class="section-title">Intelligence Built In</h2>
+      <p class="section-subtitle">Our AI makes everything smarter — from writing task descriptions to matching the perfect tasker.</p>
+
+      <div class="ai-grid">
+        <div class="ai-card reveal">
+          <div class="ai-card-icon">✍️</div>
+          <h3>AI Task Description</h3>
+          <p>Just type a few words — our AI writes a complete, clear task description that gets more responses.</p>
+        </div>
+
+        <div class="ai-card reveal">
+          <div class="ai-card-icon">💲</div>
+          <h3>AI Price Suggestion</h3>
+          <p>Get data-driven pricing recommendations based on task complexity, category, and local market rates.</p>
+        </div>
+
+        <div class="ai-card reveal">
+          <div class="ai-card-icon">🔗</div>
+          <h3>Smart Task Matching</h3>
+          <p>Our algorithm considers skills, ratings, location, and availability to find your ideal tasker every time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT DEMO ============ -->
+  <section class="demo-section section page-section" id="demo">
+    <div class="container text-center">
+      <span class="section-label">Live Demo</span>
+      <h2 class="section-title">See TinyTasks in Action</h2>
+      <p class="section-subtitle">Experience the full flow — from posting a task to getting paid.</p>
+
+      <div class="demo-grid">
+        <!-- Demo 1: Post a Task -->
+        <div class="demo-card reveal" id="demoPost">
+          <div class="demo-card-header">
+            <span class="demo-dot" style="background:#FF6B6B;"></span>
+            <span class="demo-dot" style="background:#FBBF24;"></span>
+            <span class="demo-dot" style="background:#34D399;"></span>
+            <span style="margin-left:auto; font-size:.8rem; font-weight:600; color:var(--text-secondary);">Post a Task</span>
+          </div>
+          <div class="demo-card-body">
+            <div class="demo-form-group">
+              <label>Task Title</label>
+              <input type="text" class="demo-input" id="demoTaskTitle" placeholder="e.g., Pick up groceries" />
+            </div>
+            <div class="demo-form-group">
+              <label>Description</label>
+              <input type="text" class="demo-input ai-enhanced" id="demoTaskDesc" placeholder="AI will help write this..." readonly />
+              <span class="ai-tag">🤖 AI Enhanced</span>
+            </div>
+            <div class="demo-form-group">
+              <label>Suggested Price</label>
+              <input type="text" class="demo-input ai-enhanced" id="demoPrice" value="₹100 – ₹200" readonly />
+              <span class="ai-tag">💡 AI Suggested</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;" id="demoPostBtn">Post Task →</button>
+          </div>
+        </div>
+
+        <!-- Demo 2: AI Matching -->
+        <div class="demo-card reveal" id="demoMatch">
+          <div class="demo-card-header">
+            <span class="demo-dot" style="background:#FF6B6B;"></span>
+            <span class="demo-dot" style="background:#FBBF24;"></span>
+            <span class="demo-dot" style="background:#34D399;"></span>
+            <span style="margin-left:auto; font-size:.8rem; font-weight:600; color:var(--text-secondary);">AI Matching</span>
+          </div>
+          <div class="demo-card-body">
+            <div class="match-progress" id="matchProgress">
+              <div class="match-ring" id="matchRing">
+                <span style="font-size:1.5rem;">🤖</span>
+              </div>
+              <p style="font-weight:600; font-size:.9rem;">Finding the best tasker...</p>
+              <p style="font-size:.8rem; color:var(--text-secondary);">Analyzing 127 nearby taskers</p>
+            </div>
+
+            <div class="match-profile" id="matchResult" style="display:none;">
+              <div class="match-avatar">AK</div>
+              <div class="match-info">
+                <div class="match-name">Arjun K.</div>
+                <div class="match-rating">★★★★★ 4.9</div>
+                <div class="match-distance">0.8 km away · 12 min</div>
+              </div>
+            </div>
+
+            <div class="match-profile" id="matchResult2" style="display:none;">
+              <div class="match-avatar" style="background:var(--grad-accent);">SP</div>
+              <div class="match-info">
+                <div class="match-name">Sneha P.</div>
+                <div class="match-rating">★★★★★ 4.8</div>
+                <div class="match-distance">1.2 km away · 18 min</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Demo 3: Payment -->
+        <div class="demo-card reveal" id="demoPayment">
+          <div class="demo-card-header">
+            <span class="demo-dot" style="background:#FF6B6B;"></span>
+            <span class="demo-dot" style="background:#FBBF24;"></span>
+            <span class="demo-dot" style="background:#34D399;"></span>
+            <span style="margin-left:auto; font-size:.8rem; font-weight:600; color:var(--text-secondary);">Payment</span>
+          </div>
+          <div class="demo-card-body">
+            <div class="payment-summary">
+              <div class="payment-row">
+                <span>Task: Grocery Pickup</span>
+                <span>₹150</span>
+              </div>
+              <div class="payment-row">
+                <span>Platform fee</span>
+                <span>₹15</span>
+              </div>
+              <div class="payment-row">
+                <span>Tip</span>
+                <span>₹30</span>
+              </div>
+              <div class="payment-row total">
+                <span>Total Paid</span>
+                <span>₹195</span>
+              </div>
+            </div>
+
+            <div class="payment-status" id="paymentStatus">
+              <div class="check">✓</div>
+              <p>Payment Released!</p>
+              <span style="font-size:.8rem; color:var(--text-secondary);">Tasker earned ₹180</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOR TASKERS ============ -->
+  <section class="for-taskers section page-section" id="for-taskers">
+    <div class="container text-center">
+      <span class="section-label">Earn Money</span>
+      <h2 class="section-title">Start Earning with TinyTasks</h2>
+      <p class="section-subtitle">Join thousands of taskers earning flexible income on their own schedule.</p>
+
+      <div class="tasker-steps">
+        <div class="tasker-step reveal">
+          <span class="tasker-num">1</span>
+          <div class="tasker-icon">📱</div>
+          <h3>Sign Up</h3>
+          <p>Create your profile in 2 minutes. Add your skills and availability.</p>
+        </div>
+
+        <div class="tasker-step reveal">
+          <span class="tasker-num">2</span>
+          <div class="tasker-icon">🔍</div>
+          <h3>Browse Tasks</h3>
+          <p>See nearby tasks that match your skills. Accept ones you like.</p>
+        </div>
+
+        <div class="tasker-step reveal">
+          <span class="tasker-num">3</span>
+          <div class="tasker-icon">✅</div>
+          <h3>Complete Tasks</h3>
+          <p>Do the task, submit proof, and get approved by the poster.</p>
+        </div>
+
+        <div class="tasker-step reveal">
+          <span class="tasker-num">4</span>
+          <div class="tasker-icon">💸</div>
+          <h3>Get Paid</h3>
+          <p>Receive instant payment directly to your wallet or bank account.</p>
+        </div>
+      </div>
+
+      <div class="tasker-earnings reveal">
+        <h3>Average Tasker Earnings</h3>
+        <div class="earnings-amount" id="earningsCounter">₹0</div>
+        <div class="earnings-period">per month (part-time)</div>
+        <div style="margin-top:var(--space-xl);">
+          <a href="#contact" class="btn btn-primary">Become a Tasker →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section page-section" id="about">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">About TinyTasks</h2>
+        <p class="section-subtitle">Built by a student entrepreneur to empower everyday earners.</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-story reveal">
+          <h3>How It All Started</h3>
+          <p>TinyTasks was born from a simple observation: there are thousands of small tasks people need help with every day, and thousands of students and part-time workers looking for flexible income.</p>
+          <p>Founded by a college student who struggled to find quick, reliable help for everyday tasks, TinyTasks set out to bridge this gap with the power of AI and community.</p>
+          <p>Today, we're building the future of micro-work — making it easier for anyone to earn flexibly while helping their neighbors get things done.</p>
+
+          <div class="mission-card" style="margin-top:var(--space-xl);">
+            <h4>🎯 Our Mission</h4>
+            <p>Empower students, homemakers, and part-time workers with flexible income opportunities through an AI-powered platform that makes small tasks effortless for everyone.</p>
+          </div>
+        </div>
+
+        <div class="about-values reveal">
+          <div class="value-item">
+            <div class="value-icon" style="background:rgba(124,92,252,.1); color:var(--primary);">🌍</div>
+            <div>
+              <h4>Community First</h4>
+              <p>We connect neighbors and build stronger local communities through mutual help.</p>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon" style="background:rgba(52,211,153,.1); color:var(--accent-dark);">🤝</div>
+            <div>
+              <h4>Fair &amp; Transparent</h4>
+              <p>Honest pricing, clear fees, and fair pay for every tasker.</p>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon" style="background:rgba(255,107,138,.1); color:var(--coral);">🧠</div>
+            <div>
+              <h4>AI for Good</h4>
+              <p>We use AI to make work more accessible, not to replace it.</p>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon" style="background:rgba(251,191,36,.1); color:var(--amber);">♿</div>
+            <div>
+              <h4>Inclusive by Design</h4>
+              <p>Built for everyone — students, seniors, homemakers, and freelancers alike.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta section page-section" id="cta">
+    <div class="hero-shapes">
+      <div class="hero-shape"></div>
+      <div class="hero-shape"></div>
+    </div>
+    <div class="container cta-content">
+      <h2>Ready to Get Started?</h2>
+      <p>Join thousands of people getting tasks done and earning flexibly every day.</p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn btn-primary">🚀 Post Your First Task</a>
+        <a href="#for-taskers" class="btn btn-accent">💰 Start Earning</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section page-section" id="contact">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">Have questions? We'd love to hear from you. Send us a message!</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <h3>Let's Connect</h3>
+          <p>Whether you're a potential partner, investor, or just curious about TinyTasks — reach out and we'll get back to you within 24 hours.</p>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📧</div>
+            <span>hello@tinytasks.com</span>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <span>Bangalore, India</span>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📞</div>
+            <span>+91 98765 43210</span>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form class="contact-form-card" id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" placeholder="John Doe" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" placeholder="john@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" placeholder="Tell us what you're thinking..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              Send Message →
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3>Message Sent!</h3>
+            <p>We'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:#fff;">
+            <div class="logo-icon">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+                <path d="M19.5 7L11 20h5.5l-1 9L25 16h-5.5z" fill="white"/>
+                <path d="M10 25l3-3 2 2 5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+              </svg>
+            </div>
+            Tiny<span>Tasks</span>
+          </div>
+          <p>AI-powered micro-task marketplace connecting people who need small tasks done with nearby earners.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#categories">Categories</a>
+          <a href="#demo">Product Demo</a>
+          <a href="#ai-features">AI Features</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#for-taskers">For Taskers</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Careers</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 TinyTasks. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
